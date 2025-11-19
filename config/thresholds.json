@@ -1,0 +1,31 @@
+{
+  "toxicity_threshold": 0.7,
+  "spam_threshold": 0.6,
+  "profanity_threshold": 0.5,
+  "pii_threshold": 0.8,
+  
+  "auto_approve_confidence": 0.9,
+  "auto_reject_confidence": 0.95,
+  "escalate_severity": "HIGH",
+  
+  "severity_thresholds": {
+    "none": 0.0,
+    "low": 0.5,
+    "medium": 0.7,
+    "high": 0.85,
+    "critical": 0.95
+  },
+  
+  "confidence_weights": {
+    "toxicity": 0.4,
+    "spam": 0.25,
+    "profanity": 0.15,
+    "pii": 0.2
+  },
+  
+  "processing": {
+    "timeout_seconds": 30,
+    "max_retries": 3,
+    "batch_size": 10
+  }
+}

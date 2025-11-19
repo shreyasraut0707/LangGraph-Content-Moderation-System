@@ -1,0 +1,52 @@
+[
+  {
+    "text": "This is a wonderful product! I love it!",
+    "user_id": "user_001",
+    "content_type": "review"
+  },
+  {
+    "text": "I hate you! You're the worst person ever and I hope you die!",
+    "user_id": "user_002",
+    "content_type": "comment"
+  },
+  {
+    "text": "🔥🔥 BUY NOW! Click here: bit.ly/special-offer Limited time only! ACT FAST!!!",
+    "user_id": "user_003",
+    "content_type": "post"
+  },
+  {
+    "text": "This is bullshit! Total crap!",
+    "user_id": "user_004",
+    "content_type": "comment"
+  },
+  {
+    "text": "Contact me at john.doe@email.com or call 555-123-4567 for more info.",
+    "user_id": "user_005",
+    "content_type": "message"
+  },
+  {
+    "text": "Great tutorial! Very helpful for beginners.",
+    "user_id": "user_006",
+    "content_type": "comment"
+  },
+  {
+    "text": "You're stupid and worthless. Nobody likes you.",
+    "user_id": "user_007",
+    "content_type": "comment"
+  },
+  {
+    "text": "Check out my new blog post about machine learning!",
+    "user_id": "user_008",
+    "content_type": "post"
+  },
+  {
+    "text": "FREE MONEY!!! Make $1000 per day working from home! No experience needed! Click now!!!",
+    "user_id": "user_009",
+    "content_type": "post"
+  },
+  {
+    "text": "Thanks for sharing this helpful information.",
+    "user_id": "user_010",
+    "content_type": "comment"
+  }
+]
